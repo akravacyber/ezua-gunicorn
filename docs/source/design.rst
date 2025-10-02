@@ -75,10 +75,7 @@ WSGI application, this is not a recommended configuration.
 AsyncIO Workers
 ---------------
 
-These workers are compatible with Python 3.
-
-You can port also your application to use aiohttp_'s ``web.Application`` API and use the
-``aiohttp.worker.GunicornWebWorker`` worker.
+Third-party workers can be usedd to use Gunicorn with asyncio frameworks. 
 
 Choosing a Worker Type
 ======================
@@ -142,10 +139,6 @@ Gunicorn, while still allowing for application upgrades using the reload
 signal, as the application code will be shared among workers but loaded only in
 the worker processes (unlike when using the preload setting, which loads the
 code in the master process).
-
-.. note::
-   Under Python 2.x, you need to install the 'futures' package to use this
-   feature.
 
 .. _Greenlets: https://github.com/python-greenlet/greenlet
 .. _Eventlet: http://eventlet.net/
